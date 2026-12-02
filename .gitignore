@@ -1,2 +1,4 @@
 **/inputs/*
+**/rust/target/**
 input_downloader.sh
+*.DS_Store*
