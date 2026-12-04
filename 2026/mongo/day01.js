@@ -51,9 +51,6 @@ function solve(fileName) {
       }
     }
   ];
-
-  print(pipeline)
-
   const result = getCollection().aggregate(pipeline);
   print(result)
 }
